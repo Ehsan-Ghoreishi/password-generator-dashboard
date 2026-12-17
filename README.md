@@ -1,6 +1,8 @@
 # Password Generator Dashboard
 
-![Screenshot of the dashboard generating a memorable passphrase](docs/screenshot.png)
+<p align="center">
+  <img src="docs/screenshot.png" alt="Password Generator dashboard generating a memorable passphrase" width="560">
+</p>
 
 A small [Streamlit](https://streamlit.io) app for generating passwords with three strategies. It is a front end for the generator classes in `src/password_generators.py`.
 
