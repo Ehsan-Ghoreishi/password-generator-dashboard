@@ -1,5 +1,7 @@
 # Password Generator Dashboard
 
+![Screenshot of the dashboard generating a memorable passphrase](docs/screenshot.png)
+
 A small [Streamlit](https://streamlit.io) app for generating passwords with three strategies. It is a front end for the generator classes in `src/password_generators.py`.
 
 - **PIN** – digits only, 4–32 characters
@@ -34,6 +36,7 @@ src/
   dashboard.py            # Streamlit UI
   password_generators.py  # PasswordGenerator ABC + 3 implementations
 tests/                    # pytest suite
+docs/screenshot.png       # README image
 ```
 
 ## License
